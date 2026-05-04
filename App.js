@@ -1,13 +1,17 @@
 import { NavigationContainer } from "@react-navigation/native";
 import StackNavigator from "./navigator/StackNavigator";
-import FavoritesContextProvider from "./context/favoritesContext";
+import FavoritesContextProvider from "./context/FavoritesContext";
+import { Provider } from "react-redux";
+import { store } from "./store/store";
 
 export default function App() {
   return (
-    <FavoritesContextProvider>
+    // <FavoritesContextProvider> CONTEXT REACT
+    <Provider store={store}>
       <NavigationContainer>
         <StackNavigator />
       </NavigationContainer>
-    </FavoritesContextProvider>
+    </Provider>
+    // </FavoritesContextProvider>
   );
 }

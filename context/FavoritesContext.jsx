@@ -2,8 +2,8 @@ import { createContext, useState } from "react";
 
 export const FavoritesContext = createContext({
   picturesIds: [],
-  addFavorite: () => {},
-  removeFavorite: () => {},
+  addFavorite: (id) => {},
+  removeFavorite: (id) => {},
 });
 
 export default function FavoritesContextProvider({ children }) {
